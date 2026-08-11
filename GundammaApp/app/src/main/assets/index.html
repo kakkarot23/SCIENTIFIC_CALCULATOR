@@ -1,0 +1,119 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>GUNDAMMA CALCULATOR - Complete Educational & Scientific Suite</title>
+  <meta name="description" content="GUNDAMMA CALCULATOR - An all-in-one educational and scientific calculator with graphing, calculus, equation solvers, unit converter, chemistry, biology, financial EMI, statistics, and AI assistant.">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Fira+Code:wght@400;600;700&family=Inter:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body data-theme="cyberpunk">
+
+  <!-- Main App Header -->
+  <header class="header">
+    <div class="brand">
+      <div class="brand-logo">G</div>
+      <div>
+        <div class="brand-title">GUNDAMMA CALCULATOR</div>
+        <span class="brand-tag">Educational & Scientific Suite</span>
+      </div>
+    </div>
+    <div class="header-actions">
+      <button class="badge-btn" id="angleIndicator" onclick="window.gundammaApp.toggleAngleMode()">DEG</button>
+      <button class="badge-btn" onclick="document.body.setAttribute('data-theme', document.body.getAttribute('data-theme') === 'cyberpunk' ? 'light' : 'cyberpunk')">🎨 Theme</button>
+    </div>
+  </header>
+
+  <!-- Navigation Bar (Top Dashboard Tabs) -->
+  <nav class="nav-bar">
+    <button class="nav-tab active" data-view="basic">🧮 Calculator</button>
+    <button class="nav-tab" data-view="graphing">📈 Graphing</button>
+    <button class="nav-tab" data-view="solver">📐 Equation Solver</button>
+    <button class="nav-tab" data-view="calculus">∫ Calculus</button>
+    <button class="nav-tab" data-view="matrix">🧮 Matrix / Vector</button>
+    <button class="nav-tab" data-view="programmer">💻 Programmer</button>
+    <button class="nav-tab" data-view="converter">📏 Units / Currency</button>
+    <button class="nav-tab" data-view="finance">💰 Financial</button>
+    <button class="nav-tab" data-view="science">🧪 Chem & Bio</button>
+    <button class="nav-tab" data-view="statistics">📊 Statistics</button>
+    <button class="nav-tab" data-view="uncertainty">🔬 Uncertainty</button>
+    <button class="nav-tab" data-view="formulas">📚 Formulas</button>
+    <button class="nav-tab" data-view="education">🎓 Education</button>
+    <button class="nav-tab" data-view="ai">🤖 AI Assistant</button>
+  </nav>
+
+  <!-- Main Container -->
+  <main class="app-container">
+    
+    <!-- Primary Workspace Panel -->
+    <section class="workspace-panel">
+      
+      <!-- Calculator Dual-Line Screen -->
+      <div class="calculator-screen">
+        <div class="screen-top-bar">
+          <div class="screen-indicators">
+            <span class="indicator active">DEG</span>
+            <span class="indicator" id="memIndicator">M</span>
+          </div>
+          <div class="format-options">
+            <button class="format-btn active" onclick="window.gundammaApp.setFormat('STD')">STD</button>
+            <button class="format-btn" onclick="window.gundammaApp.setFormat('SCI')">SCI</button>
+            <button class="format-btn" onclick="window.gundammaApp.setFormat('ENG')">ENG</button>
+            <button class="format-btn" onclick="window.gundammaApp.setFormat('FRAC')">a b/c</button>
+          </div>
+        </div>
+        <div class="expression-line" id="exprDisplay"></div>
+        <div class="result-line" id="resDisplay">0</div>
+      </div>
+
+      <!-- Dynamic View / Keypad Area -->
+      <div class="view-content" id="viewContent">
+        <!-- Rendered dynamically by app.js -->
+      </div>
+
+    </section>
+
+    <!-- Side Panel (History Log & Shortcuts) -->
+    <aside class="side-panel">
+      <div class="card-panel">
+        <div class="panel-header">
+          <div class="panel-title">🕘 History Log</div>
+          <button class="badge-btn" onclick="window.gundammaApp.clearHistory()">Clear</button>
+        </div>
+        <div class="history-list" id="historyList">
+          <div style="color: var(--text-dim); font-size: 0.85rem; text-align: center; padding: 20px 0;">No calculations yet</div>
+        </div>
+      </div>
+
+      <div class="card-panel">
+        <div class="panel-title">⌨️ Keyboard Shortcuts</div>
+        <div style="font-size: 0.8rem; color: var(--text-muted); line-height: 1.6; margin-top: 8px;">
+          <div><strong style="color: var(--accent-cyan);">Enter</strong> = Compute (=)</div>
+          <div><strong style="color: var(--accent-cyan);">Esc</strong> = All Clear (AC)</div>
+          <div><strong style="color: var(--accent-cyan);">Backspace</strong> = Delete (⌫)</div>
+          <div><strong style="color: var(--accent-cyan);">+ − * /</strong> = Basic Ops</div>
+          <div><strong style="color: var(--accent-cyan);">^</strong> = Exponentiation (xʸ)</div>
+        </div>
+      </div>
+    </aside>
+
+  </main>
+
+  <!-- Script Imports -->
+  <script src="js/math_engine.js"></script>
+  <script src="js/graphing_engine.js"></script>
+  <script src="js/algebra_solver.js"></script>
+  <script src="js/calculus_engine.js"></script>
+  <script src="js/matrix_vector_engine.js"></script>
+  <script src="js/programmer_engine.js"></script>
+  <script src="js/converter_engine.js"></script>
+  <script src="js/applied_science.js"></script>
+  <script src="js/statistics_engine.js"></script>
+  <script src="js/uncertainty_engine.js"></script>
+  <script src="js/education_ai_engine.js"></script>
+  <script src="js/app.js"></script>
+</body>
+</html>

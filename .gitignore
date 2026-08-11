@@ -1,0 +1,8 @@
+node_modules/
+.idea/
+.vscode/
+.gradle/
+GundammaApp/build/
+GundammaApp/app/build/
+GundammaApp/local.properties
+*.iml
